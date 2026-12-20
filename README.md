@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 # Aditi Dalvi | Personal Profile Card
 
 A responsive personal profile card with a light/dark mode toggle, built as a single `index.html` file with HTML, CSS and JavaScript.
@@ -34,3 +35,14 @@ HTML5, CSS3, vanilla JavaScript
 ## License
 
 [MIT or leave out]
+=======
+﻿# Aditi Dalvi profile card
+
+For GitHub Pages, publish these files together at the repository site's publishing root:
+
+- `index.html` (the page served at the site root)
+- `profile.jpeg` (profile portrait)
+- `Aditi-Dalvi-Resume.pdf` (download button target)
+
+`profile-card.html` is also included as a descriptive copy of `index.html`.
+>>>>>>> Stashed changes
