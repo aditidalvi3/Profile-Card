@@ -6,6 +6,9 @@ A responsive personal profile card with a light/dark mode toggle, built as a sin
 **Live demo:** https://aditidalvi3.github.io/Profile-Card/
 
 ![Light and dark mode screenshot]
+<img width="1920" height="1020" alt="Screenshot 2026-12-21 011344" src="https://github.com/user-attachments/assets/85fe4a4d-1d2c-4718-8dca-b48a507386c5" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-21 011402" src="https://github.com/user-attachments/assets/901f4a24-7207-41e2-8580-c15262d0b665" />
+
 
 
 ## Features
@@ -33,12 +36,7 @@ No installation, build step or dependencies required.
 HTML5, CSS3, vanilla JavaScript
 
 ## License
-
-[MIT or leave out]
-=======
 ﻿# Aditi Dalvi profile card
-
-For GitHub Pages, publish these files together at the repository site's publishing root:
 
 - `index.html` (the page served at the site root)
 - `profile.jpeg` (profile portrait)
