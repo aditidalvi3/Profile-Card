@@ -6,8 +6,8 @@ A responsive personal profile card with a light/dark mode toggle, built as a sin
 **Live demo:** https://aditidalvi3.github.io/Profile-Card/
 
 ![Light and dark mode screenshot]
-<img width="1920" height="1020" alt="Screenshot 2026-12-21 011344" src="https://github.com/user-attachments/assets/85fe4a4d-1d2c-4718-8dca-b48a507386c5" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-21 011402" src="https://github.com/user-attachments/assets/901f4a24-7207-41e2-8580-c15262d0b665" />
+<img width="1918" height="869" alt="Screenshot 2026-12-21 011344" src="https://github.com/user-attachments/assets/d64bd5fc-1b07-404f-b638-032a8318acf6" />
+<img width="1920" height="860" alt="Screenshot 2026-12-21 011402" src="https://github.com/user-attachments/assets/82f467f8-b7e7-46d8-bc1f-f39ea1c87e29" />
 
 
 
